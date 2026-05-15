@@ -15,8 +15,8 @@ export const playground = {
   order: 2,
   label: "Grid movement",
   summary: "Two-dimensional grid navigation that clamps ragged rows instead of inventing cells.",
-  x: ["moveGrid"],
-  s: [
+  exports: ["moveGrid"],
+  sources: [
     "apps/site/src/sections/GridPlayground.tsx",
     "packages/keyboard-navigation/src/grid.ts",
   ],

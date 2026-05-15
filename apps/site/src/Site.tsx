@@ -1,31 +1,6 @@
-import packageJson from "../../../packages/keyboard-navigation/package.json?raw";
-import readme from "../../../packages/keyboard-navigation/README.md?raw";
-import indexSource from "../../../packages/keyboard-navigation/src/index.ts?raw";
-import { extractExports } from "@interactive-os/document";
 import { playgrounds } from "./playgrounds.ts";
 import { SectionSpec, SourceProjection } from "./SsotProjection.tsx";
-
-const publicExports = [...extractExports(indexSource)].sort();
-const pkg = JSON.parse(packageJson) as {
-  name: string;
-  version: string;
-  description: string;
-  license: string;
-  dependencies?: Record<string, string>;
-};
-const packageDoc = {
-  name: pkg.name,
-  title: pkg.name.split("/").pop() ?? pkg.name,
-  version: pkg.version,
-  description: pkg.description,
-  license: pkg.license,
-  runtimeDeps: Object.keys(pkg.dependencies ?? {}).length,
-  publicExports: publicExports.length,
-  summary: readme
-    .split(/\n\n+/)
-    .find((block) => !block.startsWith("#") && !block.startsWith("```"))
-    ?.trim() ?? pkg.description,
-};
+import { packageDoc, publicExports } from "./siteModel.ts";
 
 export function Site() {
   return (

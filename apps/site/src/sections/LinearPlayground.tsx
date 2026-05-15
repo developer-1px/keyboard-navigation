@@ -9,8 +9,8 @@ export const playground = {
   order: 1,
   label: "Linear movement",
   summary: "One-dimensional previous, next, first, and last navigation over stable item ids.",
-  x: ["moveLinear"],
-  s: [
+  exports: ["moveLinear"],
+  sources: [
     "apps/site/src/sections/LinearPlayground.tsx",
     "packages/keyboard-navigation/src/linear.ts",
   ],

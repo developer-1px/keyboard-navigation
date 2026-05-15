@@ -9,7 +9,8 @@
     "preview": "vite preview --host 127.0.0.1"
   },
   "dependencies": {
-    "@interactive-os/document": "file:../../../keyboard/packages/document",
+    "@interactive-os/document": "workspace:*",
+    "@interactive-os/site-generator": "workspace:*",
     "@interactive-os/keyboard-navigation": "workspace:*",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

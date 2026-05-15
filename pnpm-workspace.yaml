@@ -1,3 +1,5 @@
 packages:
+  - "../document"
+  - "../site-generator"
   - "apps/*"
   - "packages/*"

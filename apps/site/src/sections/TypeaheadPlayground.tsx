@@ -15,8 +15,8 @@ export const playground = {
   order: 4,
   label: "Type-ahead match",
   summary: "Prefix matching over visible labels while buffer timing stays outside this package.",
-  x: ["findTypeaheadMatch"],
-  s: [
+  exports: ["findTypeaheadMatch"],
+  sources: [
     "apps/site/src/sections/TypeaheadPlayground.tsx",
     "packages/keyboard-navigation/src/typeahead.ts",
   ],

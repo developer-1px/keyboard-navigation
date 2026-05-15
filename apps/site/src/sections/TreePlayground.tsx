@@ -38,8 +38,8 @@ export const playground = {
   order: 3,
   label: "Visible tree order",
   summary: "Depth-first visible ordering for tree widgets, with collapsed descendants omitted.",
-  x: ["visibleTreeItems"],
-  s: [
+  exports: ["visibleTreeItems"],
+  sources: [
     "apps/site/src/sections/TreePlayground.tsx",
     "packages/keyboard-navigation/src/tree.ts",
   ],
