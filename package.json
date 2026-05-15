@@ -1,0 +1,10 @@
+{
+  "name": "keyboard-navigation-master",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm --filter @interactive-os/keyboard-navigation test"
+  }
+}

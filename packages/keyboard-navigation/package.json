@@ -1,0 +1,36 @@
+{
+  "name": "@interactive-os/keyboard-navigation",
+  "version": "0.1.0",
+  "description": "Headless keyboard navigation primitives for collection widgets. WAI-ARIA/APG vocabulary, plain data only.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test --import tsx test/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "keyboard-navigation",
+    "headless",
+    "aria",
+    "wai-aria",
+    "apg",
+    "roving-tabindex",
+    "active-descendant",
+    "interactive-os"
+  ],
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "~6.0.3"
+  }
+}
