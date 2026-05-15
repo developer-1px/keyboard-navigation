@@ -5,6 +5,9 @@
   "type": "module",
   "scripts": {
     "build": "pnpm -r build",
+    "dev": "pnpm --filter @interactive-os/keyboard-navigation-site dev",
+    "site:build": "pnpm --filter @interactive-os/keyboard-navigation-site build",
+    "site:preview": "pnpm --filter @interactive-os/keyboard-navigation-site preview",
     "test": "pnpm --filter @interactive-os/keyboard-navigation test"
   }
 }
