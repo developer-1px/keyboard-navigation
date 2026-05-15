@@ -1,24 +1,20 @@
 import { packageDoc, publicExports } from "./packageDoc.ts";
 import { playgrounds } from "./playgrounds.ts";
-import { SectionSpec } from "./SectionSpec.tsx";
-import { SourceProjection } from "./SourceProjection.tsx";
+import { SectionSpec, SourceProjection } from "./SsotProjection.tsx";
 
 export function Site() {
   return (
     <div className="site">
       <header className="hero">
-        <div className="hero-copy">
-          <span className="tag">{packageDoc.name} · SSOT documentation</span>
-          <h1>{packageDoc.title}</h1>
-          <p className="lede">{packageDoc.summary}</p>
-          <div className="meta" aria-label="Package metadata">
-            <span><b>{packageDoc.runtimeDeps}</b> runtime deps</span>
-            <span><b>{packageDoc.publicExports}</b> public exports</span>
-            <span><b>{packageDoc.version}</b> version</span>
-            <span><b>{packageDoc.license}</b> license</span>
-          </div>
+        <span className="tag">{packageDoc.name} · SSOT documentation</span>
+        <h1>{packageDoc.title}</h1>
+        <p className="lede">{packageDoc.summary}</p>
+        <div className="meta" aria-label="Package metadata">
+          <span><b>{packageDoc.runtimeDeps}</b> runtime deps</span>
+          <span><b>{packageDoc.publicExports}</b> public exports</span>
+          <span><b>{packageDoc.version}</b> version</span>
+          <span><b>{packageDoc.license}</b> license</span>
         </div>
-        <div className="hero-visual" aria-hidden="true" />
       </header>
 
       <main>
