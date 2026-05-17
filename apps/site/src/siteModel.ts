@@ -32,7 +32,7 @@ export const siteModel = createPackageSiteModel({
   packageJson,
   readme,
   publicApiSource,
-  demos: playgrounds,
+  playgrounds,
   sourceMap,
   isDocumentedSource: (filename) => filename.startsWith(packageSourcePrefix),
 });
